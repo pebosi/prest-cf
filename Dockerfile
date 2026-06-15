@@ -1,6 +1,6 @@
-FROM postgrest/postgrest:v13.0.7 AS upstream
+FROM postgrest/postgrest:v14.13 AS upstream
 
-FROM alpine:3.22
+FROM alpine:3.23
 
 RUN apk add --no-cache libpq jq
 
